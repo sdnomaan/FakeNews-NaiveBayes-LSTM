@@ -23,7 +23,8 @@ Two different models are implemented:
 ---
 
 ## 📊 Dataset
-We use the [Kaggle Fake News Dataset](https://www.kaggle.com/c/fake-news).
+📌 Download `train.csv` from Kaggle: [Fake News Dataset](https://www.kaggle.com/c/fake-news)
+   We use the [Kaggle Fake News Dataset](https://www.kaggle.com/c/fake-news).
 
 | Column  | Description                 |
 |---------|-----------------------------|
